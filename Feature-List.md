@@ -1,6 +1,6 @@
 # MVP List
 
-**Petsy**, a platform for raccoon's to sell their finger-paintings, and other pet related art projects. 
+**SoulVibe**, A one-stop app that brings together fitness, nutrition, meditation, mood tracking, and community support for a balanced and happy you.
 
 ## 1. User Authentication
 
