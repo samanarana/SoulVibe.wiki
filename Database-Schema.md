@@ -14,7 +14,7 @@ Database Schema: https://dbdiagram.io/d/SoulVibe-6543d7587d8bbd64655f0a2a
 | column name     | data type | details                        |
 |-----------------|-----------|--------------------------------|
 | id              | integer   | not null, primary key          |
-| userId          | integer   | not null, foreign key (Users.id) |
+| userId          | integer   | not null, foreign key |
 | date            | date      | not null, unique               |
 | content         | text      | not null                       |
 | mood_emoji      | string    | not null                       |
@@ -27,7 +27,7 @@ Database Schema: https://dbdiagram.io/d/SoulVibe-6543d7587d8bbd64655f0a2a
 | column name     | data type | details                        |
 |-----------------|-----------|--------------------------------|
 | id              | integer   | not null, primary key          |
-| userId          | integer   | not null, foreign key (Users.id) |
+| userId          | integer   | not null, foreign key |
 | date            | date      | not null, unique               |
 | meal_type       | string    | not null                       |
 
@@ -38,7 +38,7 @@ Database Schema: https://dbdiagram.io/d/SoulVibe-6543d7587d8bbd64655f0a2a
 | column name     | data type | details                        |
 |-----------------|-----------|--------------------------------|
 | id              | integer   | not null, primary key          |
-| userId          | integer   | not null, foreign key (Users.id) |
+| userId          | integer   | not null, foreign key |
 | date            | date      | not null, unique               |
 | exercise_type   | string    | not null                       |
 | duration        | integer   | not null                       |
@@ -51,7 +51,7 @@ Database Schema: https://dbdiagram.io/d/SoulVibe-6543d7587d8bbd64655f0a2a
 | column name     | data type | details                        |
 |-----------------|-----------|--------------------------------|
 | id              | integer   | not null, primary key          |
-| userId          | integer   | not null, foreign key (Users.id) |
+| userId          | integer   | not null, foreign key  |
 | date            | date      | not null, unique               |
 | duration        | integer   | not null                       |
 | meditation_type | string    | not null                       |
@@ -63,7 +63,7 @@ Database Schema: https://dbdiagram.io/d/SoulVibe-6543d7587d8bbd64655f0a2a
 | column name     | data type | details                        |
 |-----------------|-----------|--------------------------------|
 | id              | integer   | not null, primary key          |
-| userId          | integer   | not null, foreign key (Users.id) |
+| userId          | integer   | not null, foreign key  |
 | type            | string    | not null                       |
 | content         | text      | not null                       |
 | scheduled_at    | date      | not null, unique               |
